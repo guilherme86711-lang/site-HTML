@@ -1,0 +1,17 @@
+* { padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-align: center;
+    
+}
+
+body {
+    font-family: georgia;
+    background-color: rgb(245, 208, 43);
+    color: rgb(243, 10, 146);
+}
+
+p {
+    font-family: times New roman  ;
+    color:rgb(250, 8, 8) ;
+}
