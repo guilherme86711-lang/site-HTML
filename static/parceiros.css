@@ -6,6 +6,7 @@
 }
 
 body {
+    font-size: 30px;
     font-family: georgia;
     background-color: rgb(245, 208, 43);
     color: rgb(243, 10, 146);
@@ -14,4 +15,12 @@ body {
 p {
     font-family: times New roman  ;
     color:rgb(250, 8, 8) ;
+    text-align: center;
+}
+body{
+    background-image: url(../static/img/wpp-2.png);
+    background-position-x: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }

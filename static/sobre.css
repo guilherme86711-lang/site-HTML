@@ -1,0 +1,27 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-align: center;
+    
+
+}
+body{
+    font-size: 30px;
+      font-family: TIMES NEW ROMAN;
+        background-color: rgb(245, 208, 43);
+        color: rgb(15, 15, 15);
+}
+
+p{
+    text-align: center;
+    font-family: arial;
+    color: rgb(253, 121, 143);
+}
+body{
+    background-image: url(../static/img/wpp-4.png);
+    background-position-x: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}

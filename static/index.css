@@ -1,17 +1,35 @@
 *{
-    padding: 0;
-    margin: 0;
+    padding: 25;
+    margin: 15;
     box-sizing: border-box;
     text-align: center;
     
 }
+
 body {
         font-family: TIMES NEW ROMAN;
         background-color: rgb(245, 208, 43);
         color: rgb(0, 0, 0);
+        font-size: 30px;
 }
 
 p { 
     font-family: georgia;
     color: rgb(245, 95, 123);
+}
+
+.botao {
+    background-color: rgb(52, 40, 228);
+    color: white;
+    padding: 9px 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+body{
+    background-image: url(../static/img/wpp-1.png);
+    background-position-x: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
