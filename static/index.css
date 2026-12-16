@@ -11,11 +11,14 @@ body {
         background-color: rgb(245, 208, 43);
         color: rgb(0, 0, 0);
         font-size: 30px;
+        margin-top: -50px;
 }
 
 p { 
     font-family: georgia;
-    color: rgb(245, 95, 123);
+    color: rgb(0, 0, 0);
+    font-size: 35px;
+    margin-top: -50;
 }
 
 .botao {

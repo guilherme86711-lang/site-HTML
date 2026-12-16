@@ -16,10 +16,10 @@ body{
 p{
      text-align: center;
     font-family: times New Roman;
-    color: rgb(228, 30, 63);
+    color: rgb(255, 255, 255);
 }
 body{
-    background-image: url(../static/img/wpp-3.png);
+    background-image: url(../static/img/wpp-1.png);
     background-position-x: center;
     background-size: cover;
     background-repeat: no-repeat;

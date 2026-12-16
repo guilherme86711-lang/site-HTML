@@ -16,7 +16,7 @@ body{
 p{
     text-align: center;
     font-family: arial;
-    color: rgb(253, 121, 143);
+    color: rgb(255, 255, 255);
 }
 body{
     background-image: url(../static/img/wpp-4.png);
@@ -24,4 +24,5 @@ body{
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
+    
 }
