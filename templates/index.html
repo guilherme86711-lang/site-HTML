@@ -1,30 +1,15 @@
-<!DOCTYPE html>
-<html lang="pt">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>pet shop do Gui</title>
-    <link rel="stylesheet" href="../static/index.css">
+{% extends "base.html" %}
 
-</head>
-<body>
+{% block title %}Início | Pet Shop do Gui{% endblock %}
+{% block body_class %}pagina-inicio{% endblock %}
 
-    <h1>
-        Pet shop do Gui
-    </h1>
-    <p>
-        Deixando a saúde do seu cão em dia
-    </p>
-    <button>
-        <a href="../templates/parceiros.html" class="botao" >parceiros</a>
-    </button>
-    <button>
-        <a href="../templates/servicos.html"class="botao" >serviços</a>
-    </button>
-    <button>
-        <a href="../templates/sobre.html" class="botao" >sobre nós</a>
-    </button>
-    
-
-</body>
-</html>
+{% block content %}
+<section class="hero">
+    <h1>Pet Shop do Gui</h1>
+    <p>Deixando a saúde e o bem-estar do seu cão em dia.</p>
+    <div class="hero-actions">
+        <a class="botao" href="{{ url_for('servicos') }}">Ver serviços</a>
+        <a class="botao botao-secundario" href="{{ url_for('sobre') }}">Conheça-nos</a>
+    </div>
+</section>
+{% endblock %}

@@ -1,28 +1,19 @@
-<!DOCTYPE html>
-<html lang="pt">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>serviços</title>
-    <link rel="stylesheet" href="../static/servicos.css">
-</head>
-<body>
-    <h1>
-        Aqui você encontra todos os nossos serviços disponiveis
-    </h1>
+{% extends "base.html" %}
 
+{% block title %}Serviços | Pet Shop do Gui{% endblock %}
+{% block body_class %}pagina-servicos{% endblock %}
 
-    
-    <p>Banho</p>
-    <p>Aparar os pelos</p>
-    <p>Medicamentos</p>
-    <p>Cortar unhas</p>
-    <p>Adestramento</p>
-
-<button>
-    <a href="../templates/index.html">pagina inicial</a>
-
-</button>
-<img src="img/servicos.png" alt="Serviços para pets">
-</body>
-</html>
+{% block content %}
+<section class="conteudo">
+    <h1>Nossos serviços</h1>
+    <p class="destaque">Cuidados completos para manter seu pet saudável, limpo e feliz.</p>
+    <ul class="lista-servicos">
+        <li>Banho</li>
+        <li>Aparar os pelos</li>
+        <li>Medicamentos</li>
+        <li>Cortar unhas</li>
+        <li>Adestramento</li>
+    </ul>
+    <img src="{{ url_for('static', filename='img/servicos-banner.jpg') }}" alt="Serviços disponíveis para pets">
+</section>
+{% endblock %}

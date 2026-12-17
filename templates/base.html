@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{% block description %}Pet Shop do Gui - cuidado completo para seu melhor amigo.{% endblock %}">
+    <title>{% block title %}Pet Shop do Gui{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='base.css') }}">
+</head>
+<body class="{% block body_class %}{% endblock %}">
+    <header class="site-header">
+        <a class="brand" href="{{ url_for('home') }}">Pet Shop do Gui</a>
+        <nav class="main-nav" aria-label="Navegação principal">
+            <a href="{{ url_for('home') }}">Início</a>
+            <a href="{{ url_for('servicos') }}">Serviços</a>
+            <a href="{{ url_for('parceiros') }}">Parceiros</a>
+            <a href="{{ url_for('sobre') }}">Sobre nós</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <p>Pet Shop do Gui - carinho e cuidado para seu pet.</p>
+    </footer>
+</body>
+</html>

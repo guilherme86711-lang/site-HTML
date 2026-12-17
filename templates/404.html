@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}Página não encontrada | Pet Shop do Gui{% endblock %}
+
+{% block content %}
+<section class="conteudo">
+    <h1>Página não encontrada</h1>
+    <p class="destaque">O endereço solicitado não existe.</p>
+    <a class="botao" href="{{ url_for('home') }}">Voltar ao início</a>
+</section>
+{% endblock %}
